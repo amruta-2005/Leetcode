@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/amruta-2005/Leetcode/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/amruta-2005/Leetcode/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/amruta-2005/Leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/amruta-2005/Leetcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/amruta-2005/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/amruta-2005/Leetcode/tree/master/0258-add-digits) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/amruta-2005/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/amruta-2005/Leetcode/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/amruta-2005/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0907-sum-of-subarray-minimums](https://github.com/amruta-2005/Leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/amruta-2005/Leetcode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -375,4 +377,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/amruta-2005/Leetcode/tree/master/2301-match-substring-after-replacement) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/amruta-2005/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
