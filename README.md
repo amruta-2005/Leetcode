@@ -60,12 +60,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/amruta-2005/Leetcode/tree/master/0258-add-digits) |
 | [1248-count-number-of-nice-subarrays](https://github.com/amruta-2005/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/amruta-2005/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3894-traffic-signal-color](https://github.com/amruta-2005/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/amruta-2005/Leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/amruta-2005/Leetcode/tree/master/0258-add-digits) |
 | [0735-asteroid-collision](https://github.com/amruta-2005/Leetcode/tree/master/0735-asteroid-collision) |
+| [3894-traffic-signal-color](https://github.com/amruta-2005/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/amruta-2005/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/amruta-2005/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/amruta-2005/Leetcode/tree/master/2301-match-substring-after-replacement) |
+| [3894-traffic-signal-color](https://github.com/amruta-2005/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Monotonic Stack
 |  |
 | ------- |
